@@ -1,0 +1,8 @@
+{
+  "name": "veu-relay",
+  "version": "1.0.0",
+  "description": "Servidor relay do Véu: guarda e entrega envelopes cifrados de ponta a ponta",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
